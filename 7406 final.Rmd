@@ -41,8 +41,8 @@ library(readr)
 
 ```{r load-data}
 # Load the data
-gas_path <- "~/Desktop/GASREGW.csv"
-wti_path <- "~/Desktop/DCOILWTICO.csv"
+gas_path <- "GASREGW.csv"
+wti_path <- "DCOILWTICO.csv"
 
 gas <- read_csv(gas_path) %>%
   rename(Date = observation_date, GasPrice = GASREGW) %>%
